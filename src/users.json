@@ -1,0 +1,8 @@
+{
+  "test@mergington.edu": {
+    "name": "Test Student",
+    "grade": "11th",
+    "password_hash": "c1ead0dc5c2bbe121db12293507593e62375b829500f3bc06b89ee70d3a558f3",
+    "salt": "41a10cf0653e8f15ca54a3a072a89d69"
+  }
+}
